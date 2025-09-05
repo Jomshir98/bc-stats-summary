@@ -1,0 +1,950 @@
+browser,os,time,value
+Amazon Silk,tablet/Android,1656633600,3
+Amazon Silk,tablet/Android,1656720000,3
+Amazon Silk,tablet/Android,1656806400,3
+Amazon Silk,tablet/Android,1656892800,3
+Amazon Silk,tablet/Android,1656979200,3
+Amazon Silk,tablet/Android,1657065600,3
+Amazon Silk,tablet/Android,1657152000,3
+Amazon Silk,tablet/Android,1657238400,3
+Amazon Silk,tablet/Android,1657324800,3
+Amazon Silk,tablet/Android,1657411200,3
+Amazon Silk,tablet/Android,1657497600,3
+Amazon Silk,tablet/Android,1657584000,3
+Amazon Silk,tablet/Android,1657670400,3
+Amazon Silk,tablet/Android,1657756800,3
+Amazon Silk,tablet/Android,1657843200,3
+Amazon Silk,tablet/Android,1657929600,3
+Amazon Silk,tablet/Android,1658016000,3
+Amazon Silk,tablet/Android,1658102400,3
+Amazon Silk,tablet/Android,1658188800,3
+Amazon Silk,tablet/Android,1658275200,3
+Amazon Silk,tablet/Android,1658361600,3
+Amazon Silk,tablet/Android,1658448000,2.8375
+Amazon Silk,tablet/Android,1658534400,2
+Amazon Silk,tablet/Android,1658620800,2
+Amazon Silk,tablet/Android,1658707200,2
+Amazon Silk,tablet/Android,1658793600,2
+Amazon Silk,tablet/Android,1658880000,2
+Amazon Silk,tablet/Android,1658966400,2
+Amazon Silk,tablet/Android,1659052800,2
+Amazon Silk,tablet/Android,1659139200,2
+Amazon Silk,tablet/Android,1659225600,2
+Amazon Silk,tablet/Android,1659312000,1.5819444444444444
+Chrome,desktop/Linux,1656633600,73.55034722222223
+Chrome,desktop/Linux,1656720000,75.51388888888889
+Chrome,desktop/Linux,1656806400,75.45798611111111
+Chrome,desktop/Linux,1656892800,74.77083333333333
+Chrome,desktop/Linux,1656979200,78.24444444444444
+Chrome,desktop/Linux,1657065600,79.60034722222223
+Chrome,desktop/Linux,1657152000,80.67836054185481
+Chrome,desktop/Linux,1657238400,83.15104166666667
+Chrome,desktop/Linux,1657324800,83.35381944444444
+Chrome,desktop/Linux,1657411200,78.75920778318276
+Chrome,desktop/Linux,1657497600,77.6375
+Chrome,desktop/Linux,1657584000,77.29166666666667
+Chrome,desktop/Linux,1657670400,78.84861111111111
+Chrome,desktop/Linux,1657756800,79.33877692842252
+Chrome,desktop/Linux,1657843200,79.26215277777777
+Chrome,desktop/Linux,1657929600,83.68506944444445
+Chrome,desktop/Linux,1658016000,84.54722222222222
+Chrome,desktop/Linux,1658102400,85.32986111111111
+Chrome,desktop/Linux,1658188800,84.28854166666666
+Chrome,desktop/Linux,1658275200,86.11493055555556
+Chrome,desktop/Linux,1658361600,87.94479166666666
+Chrome,desktop/Linux,1658448000,91.57326388888889
+Chrome,desktop/Linux,1658534400,90.90833333333333
+Chrome,desktop/Linux,1658620800,91.73194444444445
+Chrome,desktop/Linux,1658707200,91.87361111111112
+Chrome,desktop/Linux,1658793600,92.996875
+Chrome,desktop/Linux,1658880000,91.83796940194715
+Chrome,desktop/Linux,1658966400,93.25251823549844
+Chrome,desktop/Linux,1659052800,89.88055555555556
+Chrome,desktop/Linux,1659139200,87.11215277777778
+Chrome,desktop/Linux,1659225600,89.64583333333333
+Chrome,desktop/Linux,1659312000,87.87881944444445
+Chrome,desktop/Windows,1656633600,4569.501388888889
+Chrome,desktop/Windows,1656720000,4594.330208333334
+Chrome,desktop/Windows,1656806400,4608.191666666667
+Chrome,desktop/Windows,1656892800,4621.482291666666
+Chrome,desktop/Windows,1656979200,4616.822916666667
+Chrome,desktop/Windows,1657065600,4626.1201388888885
+Chrome,desktop/Windows,1657152000,4648.49670024314
+Chrome,desktop/Windows,1657238400,4656.209722222222
+Chrome,desktop/Windows,1657324800,4655.326041666666
+Chrome,desktop/Windows,1657411200,4671.821751216123
+Chrome,desktop/Windows,1657497600,4676.023263888889
+Chrome,desktop/Windows,1657584000,4682.172916666666
+Chrome,desktop/Windows,1657670400,4679.422916666666
+Chrome,desktop/Windows,1657756800,4671.765809589993
+Chrome,desktop/Windows,1657843200,4714.467708333334
+Chrome,desktop/Windows,1657929600,4747.561458333334
+Chrome,desktop/Windows,1658016000,4751.776041666667
+Chrome,desktop/Windows,1658102400,4742.344444444445
+Chrome,desktop/Windows,1658188800,4760.906597222222
+Chrome,desktop/Windows,1658275200,4767.720486111111
+Chrome,desktop/Windows,1658361600,4753.409027777778
+Chrome,desktop/Windows,1658448000,4747.827430555555
+Chrome,desktop/Windows,1658534400,4758.528125
+Chrome,desktop/Windows,1658620800,4778.608680555555
+Chrome,desktop/Windows,1658707200,4773.665625
+Chrome,desktop/Windows,1658793600,4765.1149305555555
+Chrome,desktop/Windows,1658880000,4792.551112656467
+Chrome,desktop/Windows,1658966400,4815.163251128864
+Chrome,desktop/Windows,1659052800,4839.006597222222
+Chrome,desktop/Windows,1659139200,4877.9638888888885
+Chrome,desktop/Windows,1659225600,4863.7868055555555
+Chrome,desktop/Windows,1659312000,4859.847222222223
+Chrome,desktop/macOS,1656633600,173.02916666666667
+Chrome,desktop/macOS,1656720000,172.88958333333332
+Chrome,desktop/macOS,1656806400,168.41458333333333
+Chrome,desktop/macOS,1656892800,167.3232638888889
+Chrome,desktop/macOS,1656979200,170.04131944444444
+Chrome,desktop/macOS,1657065600,173.76041666666666
+Chrome,desktop/macOS,1657152000,172.68947551233066
+Chrome,desktop/macOS,1657238400,176.7732638888889
+Chrome,desktop/macOS,1657324800,178.46354166666666
+Chrome,desktop/macOS,1657411200,178.1841556636553
+Chrome,desktop/macOS,1657497600,178.42534722222223
+Chrome,desktop/macOS,1657584000,180.48854166666666
+Chrome,desktop/macOS,1657670400,182.99791666666667
+Chrome,desktop/macOS,1657756800,177.79742876997915
+Chrome,desktop/macOS,1657843200,171.796875
+Chrome,desktop/macOS,1657929600,171.04097222222222
+Chrome,desktop/macOS,1658016000,170.65798611111111
+Chrome,desktop/macOS,1658102400,172.0048611111111
+Chrome,desktop/macOS,1658188800,177.07638888888889
+Chrome,desktop/macOS,1658275200,183.09409722222222
+Chrome,desktop/macOS,1658361600,185.40694444444443
+Chrome,desktop/macOS,1658448000,186.70729166666666
+Chrome,desktop/macOS,1658534400,192.61180555555555
+Chrome,desktop/macOS,1658620800,200.3826388888889
+Chrome,desktop/macOS,1658707200,199.50381944444445
+Chrome,desktop/macOS,1658793600,203.60208333333333
+Chrome,desktop/macOS,1658880000,202.64394993045897
+Chrome,desktop/macOS,1658966400,206.3369225425495
+Chrome,desktop/macOS,1659052800,210.34930555555556
+Chrome,desktop/macOS,1659139200,212.48993055555556
+Chrome,desktop/macOS,1659225600,217.05104166666666
+Chrome,desktop/macOS,1659312000,221.10520833333334
+Chrome,mobile/Android,1656633600,584.1565972222222
+Chrome,mobile/Android,1656720000,577.1197916666666
+Chrome,mobile/Android,1656806400,576.3184027777778
+Chrome,mobile/Android,1656892800,573.9013888888888
+Chrome,mobile/Android,1656979200,581.5246527777778
+Chrome,mobile/Android,1657065600,585.0392361111111
+Chrome,mobile/Android,1657152000,587.1886071552623
+Chrome,mobile/Android,1657238400,590.5513888888889
+Chrome,mobile/Android,1657324800,586.1006944444445
+Chrome,mobile/Android,1657411200,595.6351633078526
+Chrome,mobile/Android,1657497600,601.7888888888889
+Chrome,mobile/Android,1657584000,608.0815972222222
+Chrome,mobile/Android,1657670400,611.8100694444445
+Chrome,mobile/Android,1657756800,619.725851285615
+Chrome,mobile/Android,1657843200,622.7923611111111
+Chrome,mobile/Android,1657929600,625.9336805555556
+Chrome,mobile/Android,1658016000,624.3086805555556
+Chrome,mobile/Android,1658102400,629.2805555555556
+Chrome,mobile/Android,1658188800,628.9934027777778
+Chrome,mobile/Android,1658275200,631.6902777777777
+Chrome,mobile/Android,1658361600,631.0069444444445
+Chrome,mobile/Android,1658448000,633.7361111111111
+Chrome,mobile/Android,1658534400,639.0645833333333
+Chrome,mobile/Android,1658620800,643.7604166666666
+Chrome,mobile/Android,1658707200,649.5673611111112
+Chrome,mobile/Android,1658793600,654.9392361111111
+Chrome,mobile/Android,1658880000,644.807719054242
+Chrome,mobile/Android,1658966400,643.205279610976
+Chrome,mobile/Android,1659052800,647.509375
+Chrome,mobile/Android,1659139200,644.8524305555555
+Chrome,mobile/Android,1659225600,650.3388888888888
+Chrome,mobile/Android,1659312000,646.4684027777778
+Chrome,mobile/iOS,1656633600,47.532291666666666
+Chrome,mobile/iOS,1656720000,49.725
+Chrome,mobile/iOS,1656806400,47.28333333333333
+Chrome,mobile/iOS,1656892800,47.450694444444444
+Chrome,mobile/iOS,1656979200,44.091319444444444
+Chrome,mobile/iOS,1657065600,43.279513888888886
+Chrome,mobile/iOS,1657152000,43.53004515456756
+Chrome,mobile/iOS,1657238400,43.93402777777778
+Chrome,mobile/iOS,1657324800,42.729166666666664
+Chrome,mobile/iOS,1657411200,45.41834607366226
+Chrome,mobile/iOS,1657497600,45.30902777777778
+Chrome,mobile/iOS,1657584000,40.479166666666664
+Chrome,mobile/iOS,1657670400,41.99652777777778
+Chrome,mobile/iOS,1657756800,39.62821403752606
+Chrome,mobile/iOS,1657843200,37.93055555555556
+Chrome,mobile/iOS,1657929600,37.19826388888889
+Chrome,mobile/iOS,1658016000,38.611805555555556
+Chrome,mobile/iOS,1658102400,41.30138888888889
+Chrome,mobile/iOS,1658188800,45.60520833333333
+Chrome,mobile/iOS,1658275200,44.595486111111114
+Chrome,mobile/iOS,1658361600,44.022222222222226
+Chrome,mobile/iOS,1658448000,46.73645833333333
+Chrome,mobile/iOS,1658534400,48.10868055555556
+Chrome,mobile/iOS,1658620800,52.55625
+Chrome,mobile/iOS,1658707200,54.18055555555556
+Chrome,mobile/iOS,1658793600,53.65034722222222
+Chrome,mobile/iOS,1658880000,52.371696801112655
+Chrome,mobile/iOS,1658966400,49.10802361931226
+Chrome,mobile/iOS,1659052800,49.8875
+Chrome,mobile/iOS,1659139200,44.17986111111111
+Chrome,mobile/iOS,1659225600,50.579861111111114
+Chrome,mobile/iOS,1659312000,52.48576388888889
+Chrome,tablet/Android,1656633600,89.45729166666666
+Chrome,tablet/Android,1656720000,90.54722222222222
+Chrome,tablet/Android,1656806400,91.68541666666667
+Chrome,tablet/Android,1656892800,91.74375
+Chrome,tablet/Android,1656979200,91.959375
+Chrome,tablet/Android,1657065600,91.42395833333333
+Chrome,tablet/Android,1657152000,90.8923237235151
+Chrome,tablet/Android,1657238400,90.10347222222222
+Chrome,tablet/Android,1657324800,90.06493055555555
+Chrome,tablet/Android,1657411200,88.84364141765114
+Chrome,tablet/Android,1657497600,93.5892361111111
+Chrome,tablet/Android,1657584000,94.71597222222222
+Chrome,tablet/Android,1657670400,96.74409722222222
+Chrome,tablet/Android,1657756800,98.00104239054899
+Chrome,tablet/Android,1657843200,95.90763888888888
+Chrome,tablet/Android,1657929600,95.18923611111111
+Chrome,tablet/Android,1658016000,94.36840277777777
+Chrome,tablet/Android,1658102400,94.23020833333334
+Chrome,tablet/Android,1658188800,95.08541666666666
+Chrome,tablet/Android,1658275200,93.73333333333333
+Chrome,tablet/Android,1658361600,92.07256944444444
+Chrome,tablet/Android,1658448000,93.25555555555556
+Chrome,tablet/Android,1658534400,93.63819444444445
+Chrome,tablet/Android,1658620800,90.58298611111111
+Chrome,tablet/Android,1658707200,90.58159722222223
+Chrome,tablet/Android,1658793600,89.73229166666667
+Chrome,tablet/Android,1658880000,91.87656467315716
+Chrome,tablet/Android,1658966400,91.48975338659257
+Chrome,tablet/Android,1659052800,91.37708333333333
+Chrome,tablet/Android,1659139200,92.55381944444444
+Chrome,tablet/Android,1659225600,91.27465277777777
+Chrome,tablet/Android,1659312000,90.9125
+Chrome,tablet/iOS,1656633600,32.27916666666667
+Chrome,tablet/iOS,1656720000,32.5625
+Chrome,tablet/iOS,1656806400,32.903819444444444
+Chrome,tablet/iOS,1656892800,32.12291666666667
+Chrome,tablet/iOS,1656979200,32.01111111111111
+Chrome,tablet/iOS,1657065600,30.500694444444445
+Chrome,tablet/iOS,1657152000,28.895797151788816
+Chrome,tablet/iOS,1657238400,30.099652777777777
+Chrome,tablet/iOS,1657324800,26.930902777777778
+Chrome,tablet/iOS,1657411200,25.90757470465601
+Chrome,tablet/iOS,1657497600,28.888194444444444
+Chrome,tablet/iOS,1657584000,28.01527777777778
+Chrome,tablet/iOS,1657670400,28.28159722222222
+Chrome,tablet/iOS,1657756800,28.067407922168172
+Chrome,tablet/iOS,1657843200,29.35798611111111
+Chrome,tablet/iOS,1657929600,28.770833333333332
+Chrome,tablet/iOS,1658016000,27.753125
+Chrome,tablet/iOS,1658102400,30.50034722222222
+Chrome,tablet/iOS,1658188800,32.73854166666667
+Chrome,tablet/iOS,1658275200,33.13229166666667
+Chrome,tablet/iOS,1658361600,36.46805555555556
+Chrome,tablet/iOS,1658448000,33.013194444444444
+Chrome,tablet/iOS,1658534400,33.03888888888889
+Chrome,tablet/iOS,1658620800,33.50694444444444
+Chrome,tablet/iOS,1658707200,36.00347222222222
+Chrome,tablet/iOS,1658793600,35.446527777777774
+Chrome,tablet/iOS,1658880000,35.92489568845619
+Chrome,tablet/iOS,1658966400,40.56339006599514
+Chrome,tablet/iOS,1659052800,37.95902777777778
+Chrome,tablet/iOS,1659139200,35.354166666666664
+Chrome,tablet/iOS,1659225600,35.985416666666666
+Chrome,tablet/iOS,1659312000,36.615972222222226
+Chrome,undefined/Chrome OS,1656633600,94.20694444444445
+Chrome,undefined/Chrome OS,1656720000,93.52708333333334
+Chrome,undefined/Chrome OS,1656806400,93.23298611111112
+Chrome,undefined/Chrome OS,1656892800,93.571875
+Chrome,undefined/Chrome OS,1656979200,92.49097222222223
+Chrome,undefined/Chrome OS,1657065600,92.13090277777778
+Chrome,undefined/Chrome OS,1657152000,92.19694338311913
+Chrome,undefined/Chrome OS,1657238400,91.67152777777778
+Chrome,undefined/Chrome OS,1657324800,90.38958333333333
+Chrome,undefined/Chrome OS,1657411200,89.83669214732453
+Chrome,undefined/Chrome OS,1657497600,87.43229166666667
+Chrome,undefined/Chrome OS,1657584000,89.90104166666667
+Chrome,undefined/Chrome OS,1657670400,87.30381944444444
+Chrome,undefined/Chrome OS,1657756800,84.80264072272412
+Chrome,undefined/Chrome OS,1657843200,85.53472222222223
+Chrome,undefined/Chrome OS,1657929600,85.95729166666666
+Chrome,undefined/Chrome OS,1658016000,86.43715277777778
+Chrome,undefined/Chrome OS,1658102400,85.65069444444444
+Chrome,undefined/Chrome OS,1658188800,88.66388888888889
+Chrome,undefined/Chrome OS,1658275200,89.6517361111111
+Chrome,undefined/Chrome OS,1658361600,85.66597222222222
+Chrome,undefined/Chrome OS,1658448000,84.21493055555555
+Chrome,undefined/Chrome OS,1658534400,86.96388888888889
+Chrome,undefined/Chrome OS,1658620800,87.66666666666667
+Chrome,undefined/Chrome OS,1658707200,87.17152777777778
+Chrome,undefined/Chrome OS,1658793600,84.25243055555555
+Chrome,undefined/Chrome OS,1658880000,86.53546592489569
+Chrome,undefined/Chrome OS,1658966400,87.57554706495311
+Chrome,undefined/Chrome OS,1659052800,87.196875
+Chrome,undefined/Chrome OS,1659139200,86.09756944444445
+Chrome,undefined/Chrome OS,1659225600,87.56145833333333
+Chrome,undefined/Chrome OS,1659312000,90.30208333333333
+Firefox,desktop/Linux,1656633600,71.86493055555556
+Firefox,desktop/Linux,1656720000,72.58055555555555
+Firefox,desktop/Linux,1656806400,70.76180555555555
+Firefox,desktop/Linux,1656892800,71.28229166666667
+Firefox,desktop/Linux,1656979200,70.065625
+Firefox,desktop/Linux,1657065600,70.09027777777777
+Firefox,desktop/Linux,1657152000,71.2813476901702
+Firefox,desktop/Linux,1657238400,70.03993055555556
+Firefox,desktop/Linux,1657324800,70.15243055555555
+Firefox,desktop/Linux,1657411200,72.14906184850591
+Firefox,desktop/Linux,1657497600,73.51527777777778
+Firefox,desktop/Linux,1657584000,75.70208333333333
+Firefox,desktop/Linux,1657670400,75.87916666666666
+Firefox,desktop/Linux,1657756800,76.99166087560806
+Firefox,desktop/Linux,1657843200,77.3326388888889
+Firefox,desktop/Linux,1657929600,77.15208333333334
+Firefox,desktop/Linux,1658016000,76.38229166666666
+Firefox,desktop/Linux,1658102400,77.2767361111111
+Firefox,desktop/Linux,1658188800,79.83298611111111
+Firefox,desktop/Linux,1658275200,79.97395833333333
+Firefox,desktop/Linux,1658361600,80.21493055555555
+Firefox,desktop/Linux,1658448000,76.87881944444445
+Firefox,desktop/Linux,1658534400,77.3125
+Firefox,desktop/Linux,1658620800,78.06666666666666
+Firefox,desktop/Linux,1658707200,78.80694444444444
+Firefox,desktop/Linux,1658793600,78.46666666666667
+Firefox,desktop/Linux,1658880000,78.4106397774687
+Firefox,desktop/Linux,1658966400,79.32302882945467
+Firefox,desktop/Linux,1659052800,81.03715277777778
+Firefox,desktop/Linux,1659139200,80.73784722222223
+Firefox,desktop/Linux,1659225600,82.10833333333333
+Firefox,desktop/Linux,1659312000,82.62604166666667
+Firefox,desktop/Windows,1656633600,1366.1114583333333
+Firefox,desktop/Windows,1656720000,1360.040625
+Firefox,desktop/Windows,1656806400,1357.904513888889
+Firefox,desktop/Windows,1656892800,1360.5559027777779
+Firefox,desktop/Windows,1656979200,1367.267361111111
+Firefox,desktop/Windows,1657065600,1373.407986111111
+Firefox,desktop/Windows,1657152000,1373.7064953108718
+Firefox,desktop/Windows,1657238400,1384.1413194444444
+Firefox,desktop/Windows,1657324800,1388.9159722222223
+Firefox,desktop/Windows,1657411200,1382.267894371091
+Firefox,desktop/Windows,1657497600,1385.6458333333333
+Firefox,desktop/Windows,1657584000,1390.0083333333334
+Firefox,desktop/Windows,1657670400,1391.6909722222222
+Firefox,desktop/Windows,1657756800,1393.6789437109103
+Firefox,desktop/Windows,1657843200,1395.7503472222222
+Firefox,desktop/Windows,1657929600,1407.7597222222223
+Firefox,desktop/Windows,1658016000,1416.776388888889
+Firefox,desktop/Windows,1658102400,1405.5152777777778
+Firefox,desktop/Windows,1658188800,1409.092013888889
+Firefox,desktop/Windows,1658275200,1404.4760416666666
+Firefox,desktop/Windows,1658361600,1408.076388888889
+Firefox,desktop/Windows,1658448000,1410.2868055555555
+Firefox,desktop/Windows,1658534400,1413.2381944444444
+Firefox,desktop/Windows,1658620800,1414.3104166666667
+Firefox,desktop/Windows,1658707200,1407.9475694444445
+Firefox,desktop/Windows,1658793600,1407.8600694444444
+Firefox,desktop/Windows,1658880000,1408.6102225312934
+Firefox,desktop/Windows,1658966400,1406.5696422368878
+Firefox,desktop/Windows,1659052800,1408.629861111111
+Firefox,desktop/Windows,1659139200,1412.8333333333333
+Firefox,desktop/Windows,1659225600,1406.1694444444445
+Firefox,desktop/Windows,1659312000,1414.9416666666666
+Firefox,desktop/macOS,1656633600,12.625
+Firefox,desktop/macOS,1656720000,12.440277777777778
+Firefox,desktop/macOS,1656806400,13.662847222222222
+Firefox,desktop/macOS,1656892800,13.631597222222222
+Firefox,desktop/macOS,1656979200,15.055208333333333
+Firefox,desktop/macOS,1657065600,18.505902777777777
+Firefox,desktop/macOS,1657152000,17.415769364362625
+Firefox,desktop/macOS,1657238400,17.863888888888887
+Firefox,desktop/macOS,1657324800,18.49965277777778
+Firefox,desktop/macOS,1657411200,20.05177206393329
+Firefox,desktop/macOS,1657497600,25.028125
+Firefox,desktop/macOS,1657584000,27.070486111111112
+Firefox,desktop/macOS,1657670400,26.103819444444444
+Firefox,desktop/macOS,1657756800,24.98262682418346
+Firefox,desktop/macOS,1657843200,26.40486111111111
+Firefox,desktop/macOS,1657929600,26.855208333333334
+Firefox,desktop/macOS,1658016000,29
+Firefox,desktop/macOS,1658102400,27.97361111111111
+Firefox,desktop/macOS,1658188800,27.00173611111111
+Firefox,desktop/macOS,1658275200,27.927083333333332
+Firefox,desktop/macOS,1658361600,29.155208333333334
+Firefox,desktop/macOS,1658448000,29.245833333333334
+Firefox,desktop/macOS,1658534400,27.991666666666667
+Firefox,desktop/macOS,1658620800,27.952083333333334
+Firefox,desktop/macOS,1658707200,30.389583333333334
+Firefox,desktop/macOS,1658793600,30.698958333333334
+Firefox,desktop/macOS,1658880000,33.278859527121
+Firefox,desktop/macOS,1658966400,32.37304619659604
+Firefox,desktop/macOS,1659052800,32.907986111111114
+Firefox,desktop/macOS,1659139200,33.687152777777776
+Firefox,desktop/macOS,1659225600,36.51493055555556
+Firefox,desktop/macOS,1659312000,37.83159722222222
+Firefox,mobile/Android,1656633600,30.663194444444443
+Firefox,mobile/Android,1656720000,30.34201388888889
+Firefox,mobile/Android,1656806400,32.165625
+Firefox,mobile/Android,1656892800,32.462152777777774
+Firefox,mobile/Android,1656979200,31.5125
+Firefox,mobile/Android,1657065600,34.021875
+Firefox,mobile/Android,1657152000,35.02118791246961
+Firefox,mobile/Android,1657238400,31.584722222222222
+Firefox,mobile/Android,1657324800,29.667361111111113
+Firefox,mobile/Android,1657411200,31.365879082696317
+Firefox,mobile/Android,1657497600,31.12986111111111
+Firefox,mobile/Android,1657584000,32.38298611111111
+Firefox,mobile/Android,1657670400,33.53611111111111
+Firefox,mobile/Android,1657756800,33.75573314801946
+Firefox,mobile/Android,1657843200,34.88125
+Firefox,mobile/Android,1657929600,34.18263888888889
+Firefox,mobile/Android,1658016000,33.102777777777774
+Firefox,mobile/Android,1658102400,33.99722222222222
+Firefox,mobile/Android,1658188800,32.312152777777776
+Firefox,mobile/Android,1658275200,31.789236111111112
+Firefox,mobile/Android,1658361600,32.378125
+Firefox,mobile/Android,1658448000,31.38715277777778
+Firefox,mobile/Android,1658534400,30.764583333333334
+Firefox,mobile/Android,1658620800,31.709375
+Firefox,mobile/Android,1658707200,31.776736111111113
+Firefox,mobile/Android,1658793600,32.119791666666664
+Firefox,mobile/Android,1658880000,33.16933240611961
+Firefox,mobile/Android,1658966400,35.14171587356721
+Firefox,mobile/Android,1659052800,36.109722222222224
+Firefox,mobile/Android,1659139200,34.22638888888889
+Firefox,mobile/Android,1659225600,34.872569444444444
+Firefox,mobile/Android,1659312000,35.9375
+Microsoft Edge,desktop/Linux,1656633600,1
+Microsoft Edge,desktop/Linux,1656720000,1
+Microsoft Edge,desktop/Linux,1656806400,1
+Microsoft Edge,desktop/Linux,1656892800,1
+Microsoft Edge,desktop/Linux,1656979200,1
+Microsoft Edge,desktop/Linux,1657065600,1
+Microsoft Edge,desktop/Linux,1657152000,1
+Microsoft Edge,desktop/Linux,1657238400,1
+Microsoft Edge,desktop/Linux,1657324800,1
+Microsoft Edge,desktop/Linux,1657411200,1
+Microsoft Edge,desktop/Linux,1657497600,1
+Microsoft Edge,desktop/Linux,1657584000,1
+Microsoft Edge,desktop/Linux,1657670400,1
+Microsoft Edge,desktop/Linux,1657756800,1
+Microsoft Edge,desktop/Linux,1657843200,1
+Microsoft Edge,desktop/Linux,1657929600,1
+Microsoft Edge,desktop/Linux,1658016000,1.003125
+Microsoft Edge,desktop/Linux,1658102400,1
+Microsoft Edge,desktop/Linux,1658188800,1
+Microsoft Edge,desktop/Linux,1658275200,1
+Microsoft Edge,desktop/Linux,1658361600,1
+Microsoft Edge,desktop/Linux,1658448000,1
+Microsoft Edge,desktop/Linux,1658534400,1
+Microsoft Edge,desktop/Linux,1658620800,1
+Microsoft Edge,desktop/Linux,1658707200,1
+Microsoft Edge,desktop/Linux,1658793600,1
+Microsoft Edge,desktop/Linux,1658880000,1
+Microsoft Edge,desktop/Linux,1658966400,1
+Microsoft Edge,desktop/Linux,1659052800,1
+Microsoft Edge,desktop/Linux,1659139200,1
+Microsoft Edge,desktop/Linux,1659225600,1
+Microsoft Edge,desktop/Linux,1659312000,1
+Microsoft Edge,desktop/Windows,1656633600,888.0798611111111
+Microsoft Edge,desktop/Windows,1656720000,893.4333333333333
+Microsoft Edge,desktop/Windows,1656806400,896.2263888888889
+Microsoft Edge,desktop/Windows,1656892800,879.846875
+Microsoft Edge,desktop/Windows,1656979200,880.9368055555556
+Microsoft Edge,desktop/Windows,1657065600,882.8305555555555
+Microsoft Edge,desktop/Windows,1657152000,895.8777353247656
+Microsoft Edge,desktop/Windows,1657238400,903.8423611111111
+Microsoft Edge,desktop/Windows,1657324800,913.9
+Microsoft Edge,desktop/Windows,1657411200,913.3148019457957
+Microsoft Edge,desktop/Windows,1657497600,924.2229166666667
+Microsoft Edge,desktop/Windows,1657584000,924.8961805555556
+Microsoft Edge,desktop/Windows,1657670400,923.6232638888889
+Microsoft Edge,desktop/Windows,1657756800,927.8742182070882
+Microsoft Edge,desktop/Windows,1657843200,939.0197916666667
+Microsoft Edge,desktop/Windows,1657929600,941.1170138888889
+Microsoft Edge,desktop/Windows,1658016000,941.8239583333333
+Microsoft Edge,desktop/Windows,1658102400,947.2927083333333
+Microsoft Edge,desktop/Windows,1658188800,952.1697916666667
+Microsoft Edge,desktop/Windows,1658275200,958.7708333333334
+Microsoft Edge,desktop/Windows,1658361600,951.8267361111111
+Microsoft Edge,desktop/Windows,1658448000,949.9291666666667
+Microsoft Edge,desktop/Windows,1658534400,957.1260416666667
+Microsoft Edge,desktop/Windows,1658620800,961.1631944444445
+Microsoft Edge,desktop/Windows,1658707200,960.7375
+Microsoft Edge,desktop/Windows,1658793600,960.7364583333333
+Microsoft Edge,desktop/Windows,1658880000,973.9245479833102
+Microsoft Edge,desktop/Windows,1658966400,986.9555401180966
+Microsoft Edge,desktop/Windows,1659052800,980.0072916666667
+Microsoft Edge,desktop/Windows,1659139200,990.8729166666667
+Microsoft Edge,desktop/Windows,1659225600,1001.7454861111111
+Microsoft Edge,desktop/Windows,1659312000,1007.4125
+Microsoft Edge,desktop/macOS,1656633600,11
+Microsoft Edge,desktop/macOS,1656720000,11
+Microsoft Edge,desktop/macOS,1656806400,11
+Microsoft Edge,desktop/macOS,1656892800,11
+Microsoft Edge,desktop/macOS,1656979200,11
+Microsoft Edge,desktop/macOS,1657065600,10.769097222222221
+Microsoft Edge,desktop/macOS,1657152000,8
+Microsoft Edge,desktop/macOS,1657238400,10.347222222222221
+Microsoft Edge,desktop/macOS,1657324800,11
+Microsoft Edge,desktop/macOS,1657411200,11
+Microsoft Edge,desktop/macOS,1657497600,11
+Microsoft Edge,desktop/macOS,1657584000,10.590625
+Microsoft Edge,desktop/macOS,1657670400,10
+Microsoft Edge,desktop/macOS,1657756800,10
+Microsoft Edge,desktop/macOS,1657843200,10
+Microsoft Edge,desktop/macOS,1657929600,10
+Microsoft Edge,desktop/macOS,1658016000,9.552777777777777
+Microsoft Edge,desktop/macOS,1658102400,9.486805555555556
+Microsoft Edge,desktop/macOS,1658188800,10.453472222222222
+Microsoft Edge,desktop/macOS,1658275200,11.91875
+Microsoft Edge,desktop/macOS,1658361600,12.409375
+Microsoft Edge,desktop/macOS,1658448000,12.089236111111111
+Microsoft Edge,desktop/macOS,1658534400,11.457986111111111
+Microsoft Edge,desktop/macOS,1658620800,11
+Microsoft Edge,desktop/macOS,1658707200,10.380902777777777
+Microsoft Edge,desktop/macOS,1658793600,9.19513888888889
+Microsoft Edge,desktop/macOS,1658880000,8
+Microsoft Edge,desktop/macOS,1658966400,8
+Microsoft Edge,desktop/macOS,1659052800,7.602777777777778
+Microsoft Edge,desktop/macOS,1659139200,7
+Microsoft Edge,desktop/macOS,1659225600,7
+Microsoft Edge,desktop/macOS,1659312000,7
+Microsoft Edge,mobile/Android,1656633600,7.976388888888889
+Microsoft Edge,mobile/Android,1656720000,6.811458333333333
+Microsoft Edge,mobile/Android,1656806400,6.439930555555556
+Microsoft Edge,mobile/Android,1656892800,5.997222222222222
+Microsoft Edge,mobile/Android,1656979200,5.080555555555556
+Microsoft Edge,mobile/Android,1657065600,5.121875
+Microsoft Edge,mobile/Android,1657152000,4.283431747134422
+Microsoft Edge,mobile/Android,1657238400,4.398611111111111
+Microsoft Edge,mobile/Android,1657324800,4.861458333333333
+Microsoft Edge,mobile/Android,1657411200,5.89819318971508
+Microsoft Edge,mobile/Android,1657497600,5.629166666666666
+Microsoft Edge,mobile/Android,1657584000,5
+Microsoft Edge,mobile/Android,1657670400,5.410763888888889
+Microsoft Edge,mobile/Android,1657756800,6
+Microsoft Edge,mobile/Android,1657843200,6.777430555555555
+Microsoft Edge,mobile/Android,1657929600,5.834722222222222
+Microsoft Edge,mobile/Android,1658016000,6.919791666666667
+Microsoft Edge,mobile/Android,1658102400,6.576041666666667
+Microsoft Edge,mobile/Android,1658188800,5.378125
+Microsoft Edge,mobile/Android,1658275200,3.6163194444444446
+Microsoft Edge,mobile/Android,1658361600,3.8541666666666665
+Microsoft Edge,mobile/Android,1658448000,4.332291666666666
+Microsoft Edge,mobile/Android,1658534400,3.5708333333333333
+Microsoft Edge,mobile/Android,1658620800,2.876955602536998
+Microsoft Edge,mobile/Android,1658707200,3.203472222222222
+Microsoft Edge,mobile/Android,1658793600,5.163194444444445
+Microsoft Edge,mobile/Android,1658880000,4.910639777468707
+Microsoft Edge,mobile/Android,1658966400,4.504341785342133
+Microsoft Edge,mobile/Android,1659052800,5.698611111111111
+Microsoft Edge,mobile/Android,1659139200,4.463541666666667
+Microsoft Edge,mobile/Android,1659225600,4.743402777777778
+Microsoft Edge,mobile/Android,1659312000,3.9364583333333334
+Microsoft Edge,mobile/iOS,1656633600,2
+Microsoft Edge,mobile/iOS,1656720000,2
+Microsoft Edge,mobile/iOS,1656806400,2
+Microsoft Edge,mobile/iOS,1656892800,2
+Microsoft Edge,mobile/iOS,1656979200,2
+Microsoft Edge,mobile/iOS,1657065600,2
+Microsoft Edge,mobile/iOS,1657152000,2
+Microsoft Edge,mobile/iOS,1657238400,2
+Microsoft Edge,mobile/iOS,1657324800,2
+Microsoft Edge,mobile/iOS,1657411200,2
+Microsoft Edge,mobile/iOS,1657497600,2
+Microsoft Edge,mobile/iOS,1657584000,2
+Microsoft Edge,mobile/iOS,1657670400,2
+Microsoft Edge,mobile/iOS,1657756800,2
+Microsoft Edge,mobile/iOS,1657843200,2
+Microsoft Edge,mobile/iOS,1657929600,2
+Microsoft Edge,mobile/iOS,1658016000,2
+Microsoft Edge,mobile/iOS,1658102400,2
+Microsoft Edge,mobile/iOS,1658188800,2
+Microsoft Edge,mobile/iOS,1658275200,2
+Microsoft Edge,mobile/iOS,1658361600,2
+Microsoft Edge,mobile/iOS,1658448000,2
+Microsoft Edge,mobile/iOS,1658534400,2
+Microsoft Edge,mobile/iOS,1658620800,2
+Microsoft Edge,mobile/iOS,1658707200,2
+Microsoft Edge,mobile/iOS,1658793600,2
+Microsoft Edge,mobile/iOS,1658880000,2
+Microsoft Edge,mobile/iOS,1658966400,2
+Microsoft Edge,mobile/iOS,1659052800,2
+Microsoft Edge,mobile/iOS,1659139200,2
+Microsoft Edge,mobile/iOS,1659225600,2
+Microsoft Edge,mobile/iOS,1659312000,2
+Microsoft Edge,tablet/iOS,1656633600,1
+Opera,desktop/Linux,1657065600,1
+Opera,desktop/Linux,1657152000,1
+Opera,desktop/Linux,1657238400,1
+Opera,desktop/Linux,1657324800,1
+Opera,desktop/Linux,1657411200,1
+Opera,desktop/Linux,1657497600,1
+Opera,desktop/Linux,1657584000,1
+Opera,desktop/Linux,1657670400,1
+Opera,desktop/Linux,1657756800,1
+Opera,desktop/Linux,1657843200,1
+Opera,desktop/Linux,1657929600,1
+Opera,desktop/Linux,1658016000,1
+Opera,desktop/Linux,1658102400,1
+Opera,desktop/Linux,1658188800,1
+Opera,desktop/Linux,1658275200,1
+Opera,desktop/Linux,1658361600,1
+Opera,desktop/Linux,1658448000,1
+Opera,desktop/Linux,1658534400,1
+Opera,desktop/Linux,1658620800,1
+Opera,desktop/Linux,1658707200,1
+Opera,desktop/Linux,1658793600,1
+Opera,desktop/Linux,1658880000,1
+Opera,desktop/Linux,1658966400,1
+Opera,desktop/Linux,1659052800,1
+Opera,desktop/Linux,1659139200,1
+Opera,desktop/Linux,1659225600,1
+Opera,desktop/Linux,1659312000,1
+Opera,desktop/Windows,1656633600,411.26979166666666
+Opera,desktop/Windows,1656720000,409.803125
+Opera,desktop/Windows,1656806400,409.32881944444443
+Opera,desktop/Windows,1656892800,410.60868055555557
+Opera,desktop/Windows,1656979200,409.0805555555556
+Opera,desktop/Windows,1657065600,411.259375
+Opera,desktop/Windows,1657152000,412.8777353247655
+Opera,desktop/Windows,1657238400,404.54305555555555
+Opera,desktop/Windows,1657324800,408.9298611111111
+Opera,desktop/Windows,1657411200,412.4332870048645
+Opera,desktop/Windows,1657497600,408.1690972222222
+Opera,desktop/Windows,1657584000,411.2298611111111
+Opera,desktop/Windows,1657670400,415.678125
+Opera,desktop/Windows,1657756800,419.5038220986796
+Opera,desktop/Windows,1657843200,422.8340277777778
+Opera,desktop/Windows,1657929600,425.6972222222222
+Opera,desktop/Windows,1658016000,422.16006944444445
+Opera,desktop/Windows,1658102400,418.2236111111111
+Opera,desktop/Windows,1658188800,419.34791666666666
+Opera,desktop/Windows,1658275200,410.9125
+Opera,desktop/Windows,1658361600,409.2211805555556
+Opera,desktop/Windows,1658448000,405.6878472222222
+Opera,desktop/Windows,1658534400,396.62361111111113
+Opera,desktop/Windows,1658620800,391.72430555555553
+Opera,desktop/Windows,1658707200,393.42048611111113
+Opera,desktop/Windows,1658793600,397.19166666666666
+Opera,desktop/Windows,1658880000,399.13178025034773
+Opera,desktop/Windows,1658966400,398.7203890239667
+Opera,desktop/Windows,1659052800,395.96875
+Opera,desktop/Windows,1659139200,396.3597222222222
+Opera,desktop/Windows,1659225600,396.8989583333333
+Opera,desktop/Windows,1659312000,402.48090277777777
+Opera,desktop/macOS,1656633600,4
+Opera,desktop/macOS,1656720000,4
+Opera,desktop/macOS,1656806400,4
+Opera,desktop/macOS,1656892800,3.624652777777778
+Opera,desktop/macOS,1656979200,3.748611111111111
+Opera,desktop/macOS,1657065600,4
+Opera,desktop/macOS,1657152000,4.208405696422369
+Opera,desktop/macOS,1657238400,5.3121527777777775
+Opera,desktop/macOS,1657324800,6
+Opera,desktop/macOS,1657411200,6
+Opera,desktop/macOS,1657497600,6
+Opera,desktop/macOS,1657584000,6
+Opera,desktop/macOS,1657670400,6
+Opera,desktop/macOS,1657756800,6
+Opera,desktop/macOS,1657843200,6
+Opera,desktop/macOS,1657929600,6
+Opera,desktop/macOS,1658016000,6
+Opera,desktop/macOS,1658102400,5.908680555555556
+Opera,desktop/macOS,1658188800,5.611111111111111
+Opera,desktop/macOS,1658275200,5
+Opera,desktop/macOS,1658361600,5.726041666666666
+Opera,desktop/macOS,1658448000,6
+Opera,desktop/macOS,1658534400,5.4163194444444445
+Opera,desktop/macOS,1658620800,5
+Opera,desktop/macOS,1658707200,5
+Opera,desktop/macOS,1658793600,5.731944444444444
+Opera,desktop/macOS,1658880000,5.261126564673157
+Opera,desktop/macOS,1658966400,5
+Opera,desktop/macOS,1659052800,5
+Opera,desktop/macOS,1659139200,4.9996527777777775
+Opera,desktop/macOS,1659225600,5
+Opera,desktop/macOS,1659312000,5
+Opera,tablet/Android,1656633600,1
+Opera,tablet/Android,1656720000,1
+Opera,tablet/Android,1656806400,1
+Opera,tablet/Android,1656892800,1
+Opera,tablet/Android,1656979200,1
+Opera,tablet/Android,1657065600,1
+Opera,tablet/Android,1657152000,1
+Opera,tablet/Android,1657238400,1
+Opera,tablet/Android,1657324800,1
+Opera,tablet/Android,1657411200,1
+Opera,tablet/Android,1657497600,1
+Opera,tablet/Android,1657584000,1
+Opera,tablet/Android,1657670400,1
+Opera,tablet/Android,1657756800,1
+Opera,tablet/Android,1657843200,1
+Opera,tablet/Android,1657929600,1
+Opera,tablet/Android,1658016000,1
+Opera,tablet/Android,1658102400,1
+Opera,tablet/Android,1658188800,1
+Opera,tablet/Android,1658275200,1
+Opera,tablet/Android,1658361600,1
+Opera,tablet/Android,1658448000,1
+Opera,tablet/Android,1658534400,1
+Opera,tablet/Android,1658620800,1
+Opera,tablet/Android,1658707200,1
+Opera,tablet/Android,1658793600,1
+Opera,tablet/Android,1658880000,1
+Opera,tablet/Android,1658966400,1
+Opera,tablet/Android,1659052800,1
+Opera,tablet/Android,1659139200,1
+Opera,tablet/Android,1659225600,1
+Opera,tablet/Android,1659312000,1
+QQ Browser,desktop/Windows,1656633600,3
+QQ Browser,desktop/Windows,1656720000,3
+QQ Browser,desktop/Windows,1656806400,3
+QQ Browser,desktop/Windows,1656892800,3
+QQ Browser,desktop/Windows,1656979200,3
+QQ Browser,desktop/Windows,1657065600,3
+QQ Browser,desktop/Windows,1657152000,3
+QQ Browser,desktop/Windows,1657238400,3
+QQ Browser,desktop/Windows,1657324800,3
+QQ Browser,desktop/Windows,1657411200,3
+QQ Browser,desktop/Windows,1657497600,3
+QQ Browser,desktop/Windows,1657584000,3
+QQ Browser,desktop/Windows,1657670400,3
+QQ Browser,desktop/Windows,1657756800,3
+QQ Browser,desktop/Windows,1657843200,3
+QQ Browser,desktop/Windows,1657929600,3
+QQ Browser,desktop/Windows,1658016000,3
+QQ Browser,desktop/Windows,1658102400,3
+QQ Browser,desktop/Windows,1658188800,2.4243055555555557
+QQ Browser,desktop/Windows,1658275200,2
+QQ Browser,desktop/Windows,1658361600,2
+QQ Browser,desktop/Windows,1658448000,2
+QQ Browser,desktop/Windows,1658534400,2
+QQ Browser,desktop/Windows,1658620800,2
+QQ Browser,desktop/Windows,1658707200,2
+QQ Browser,desktop/Windows,1658793600,2
+QQ Browser,desktop/Windows,1658880000,2
+QQ Browser,desktop/Windows,1658966400,1.370614796804446
+QQ Browser,desktop/Windows,1659052800,1
+QQ Browser,desktop/Windows,1659139200,1
+QQ Browser,desktop/Windows,1659225600,1
+QQ Browser,desktop/Windows,1659312000,1
+Safari,desktop/macOS,1656633600,56.057291666666664
+Safari,desktop/macOS,1656720000,54.927083333333336
+Safari,desktop/macOS,1656806400,57.93680555555556
+Safari,desktop/macOS,1656892800,58.030902777777776
+Safari,desktop/macOS,1656979200,60.452083333333334
+Safari,desktop/macOS,1657065600,62.18680555555556
+Safari,desktop/macOS,1657152000,63.08336227856895
+Safari,desktop/macOS,1657238400,62.718402777777776
+Safari,desktop/macOS,1657324800,64.40798611111111
+Safari,desktop/macOS,1657411200,64.86170952050034
+Safari,desktop/macOS,1657497600,64.31770833333333
+Safari,desktop/macOS,1657584000,68.55520833333334
+Safari,desktop/macOS,1657670400,70.35243055555556
+Safari,desktop/macOS,1657756800,70.57470465601112
+Safari,desktop/macOS,1657843200,69.55104166666666
+Safari,desktop/macOS,1657929600,67.41701388888889
+Safari,desktop/macOS,1658016000,69.51875
+Safari,desktop/macOS,1658102400,70.48784722222223
+Safari,desktop/macOS,1658188800,67.05520833333334
+Safari,desktop/macOS,1658275200,71.96770833333333
+Safari,desktop/macOS,1658361600,71.37604166666667
+Safari,desktop/macOS,1658448000,71.60034722222223
+Safari,desktop/macOS,1658534400,70.82569444444445
+Safari,desktop/macOS,1658620800,70.915625
+Safari,desktop/macOS,1658707200,71.62395833333333
+Safari,desktop/macOS,1658793600,72.08368055555556
+Safari,desktop/macOS,1658880000,72.49304589707927
+Safari,desktop/macOS,1658966400,71.85897881208753
+Safari,desktop/macOS,1659052800,72.00729166666666
+Safari,desktop/macOS,1659139200,69.75381944444445
+Safari,desktop/macOS,1659225600,70.18229166666667
+Safari,desktop/macOS,1659312000,71.878125
+Safari,mobile/iOS,1656633600,67.74791666666667
+Safari,mobile/iOS,1656720000,66.534375
+Safari,mobile/iOS,1656806400,66.090625
+Safari,mobile/iOS,1656892800,68.08090277777778
+Safari,mobile/iOS,1656979200,66.23055555555555
+Safari,mobile/iOS,1657065600,65.05659722222222
+Safari,mobile/iOS,1657152000,60.96734977422716
+Safari,mobile/iOS,1657238400,60.82743055555556
+Safari,mobile/iOS,1657324800,61.56701388888889
+Safari,mobile/iOS,1657411200,58.656706045865185
+Safari,mobile/iOS,1657497600,59.532291666666666
+Safari,mobile/iOS,1657584000,57.453472222222224
+Safari,mobile/iOS,1657670400,57.467708333333334
+Safari,mobile/iOS,1657756800,55.54933981931897
+Safari,mobile/iOS,1657843200,53.518055555555556
+Safari,mobile/iOS,1657929600,53.40972222222222
+Safari,mobile/iOS,1658016000,53.64756944444444
+Safari,mobile/iOS,1658102400,55.28125
+Safari,mobile/iOS,1658188800,57.74305555555556
+Safari,mobile/iOS,1658275200,56.48715277777778
+Safari,mobile/iOS,1658361600,53.29826388888889
+Safari,mobile/iOS,1658448000,51.67604166666667
+Safari,mobile/iOS,1658534400,50.72083333333333
+Safari,mobile/iOS,1658620800,54.12430555555556
+Safari,mobile/iOS,1658707200,55.829166666666666
+Safari,mobile/iOS,1658793600,55.25451388888889
+Safari,mobile/iOS,1658880000,54.85778859527121
+Safari,mobile/iOS,1658966400,53.648141715873564
+Safari,mobile/iOS,1659052800,58.388888888888886
+Safari,mobile/iOS,1659139200,60.592013888888886
+Safari,mobile/iOS,1659225600,61.04097222222222
+Safari,mobile/iOS,1659312000,63.03888888888889
+Safari,mobile/macOS,1656633600,1
+Safari,mobile/macOS,1656720000,1.0350694444444444
+Safari,mobile/macOS,1656806400,1.0295138888888888
+Safari,mobile/macOS,1656892800,1
+Safari,mobile/macOS,1656979200,1
+Safari,mobile/macOS,1657065600,1
+Safari,mobile/macOS,1657152000,1
+Safari,mobile/macOS,1657497600,1.0199488491048594
+Safari,mobile/macOS,1657584000,1
+Safari,mobile/macOS,1657843200,1
+Safari,mobile/macOS,1657929600,1
+Safari,mobile/macOS,1658102400,1
+Safari,mobile/macOS,1658188800,1
+Safari,mobile/macOS,1658534400,1
+Safari,mobile/macOS,1658793600,1
+Safari,mobile/macOS,1658880000,1
+Safari,mobile/macOS,1659052800,1.041123370110331
+Safari,mobile/macOS,1659139200,1
+Safari,mobile/macOS,1659225600,1
+Safari,mobile/macOS,1659312000,1.0037735849056604
+Safari,mobile/undefined,1658880000,1
+Safari,mobile/undefined,1658966400,1
+Safari,mobile/undefined,1659052800,1
+Safari,mobile/undefined,1659139200,1
+Safari,mobile/undefined,1659225600,1
+Safari,tablet/iOS,1656633600,3.0180555555555557
+Safari,tablet/iOS,1656720000,3.0836805555555555
+Safari,tablet/iOS,1656806400,3
+Safari,tablet/iOS,1656892800,3.1173611111111112
+Safari,tablet/iOS,1656979200,3.0548611111111112
+Safari,tablet/iOS,1657065600,3
+Safari,tablet/iOS,1657152000,3
+Safari,tablet/iOS,1657238400,3
+Safari,tablet/iOS,1657324800,3
+Safari,tablet/iOS,1657411200,3
+Safari,tablet/iOS,1657497600,2.3020833333333335
+Safari,tablet/iOS,1657584000,2.1979166666666665
+Safari,tablet/iOS,1657670400,2.3135416666666666
+Safari,tablet/iOS,1657756800,3
+Safari,tablet/iOS,1657843200,3
+Safari,tablet/iOS,1657929600,3
+Safari,tablet/iOS,1658016000,3
+Safari,tablet/iOS,1658102400,3
+Safari,tablet/iOS,1658188800,3
+Safari,tablet/iOS,1658275200,3
+Safari,tablet/iOS,1658361600,3
+Safari,tablet/iOS,1658448000,3.004513888888889
+Safari,tablet/iOS,1658534400,3
+Safari,tablet/iOS,1658620800,3
+Safari,tablet/iOS,1658707200,3
+Safari,tablet/iOS,1658793600,3
+Safari,tablet/iOS,1658880000,3
+Safari,tablet/iOS,1658966400,2.965613060090309
+Safari,tablet/iOS,1659052800,3
+Safari,tablet/iOS,1659139200,3
+Safari,tablet/iOS,1659225600,3
+Safari,tablet/iOS,1659312000,3
+Samsung Internet for Android,mobile/Android,1656633600,5.230902777777778
+Samsung Internet for Android,mobile/Android,1656720000,5.642361111111111
+Samsung Internet for Android,mobile/Android,1656806400,5.932986111111111
+Samsung Internet for Android,mobile/Android,1656892800,6
+Samsung Internet for Android,mobile/Android,1656979200,5.744097222222222
+Samsung Internet for Android,mobile/Android,1657065600,5.197916666666667
+Samsung Internet for Android,mobile/Android,1657152000,5.6179228898923235
+Samsung Internet for Android,mobile/Android,1657238400,5
+Samsung Internet for Android,mobile/Android,1657324800,5.30625
+Samsung Internet for Android,mobile/Android,1657411200,5.338429464906185
+Samsung Internet for Android,mobile/Android,1657497600,6.199652777777778
+Samsung Internet for Android,mobile/Android,1657584000,7
+Samsung Internet for Android,mobile/Android,1657670400,7
+Samsung Internet for Android,mobile/Android,1657756800,6.998957609451008
+Samsung Internet for Android,mobile/Android,1657843200,6.9690972222222225
+Samsung Internet for Android,mobile/Android,1657929600,6
+Samsung Internet for Android,mobile/Android,1658016000,6
+Samsung Internet for Android,mobile/Android,1658102400,6
+Samsung Internet for Android,mobile/Android,1658188800,6
+Samsung Internet for Android,mobile/Android,1658275200,6
+Samsung Internet for Android,mobile/Android,1658361600,6
+Samsung Internet for Android,mobile/Android,1658448000,6
+Samsung Internet for Android,mobile/Android,1658534400,6
+Samsung Internet for Android,mobile/Android,1658620800,6
+Samsung Internet for Android,mobile/Android,1658707200,6
+Samsung Internet for Android,mobile/Android,1658793600,6
+Samsung Internet for Android,mobile/Android,1658880000,5.686022253129346
+Samsung Internet for Android,mobile/Android,1658966400,5.414379993053143
+Samsung Internet for Android,mobile/Android,1659052800,5.152777777777778
+Samsung Internet for Android,mobile/Android,1659139200,3.876388888888889
+Samsung Internet for Android,mobile/Android,1659225600,4.521527777777778
+Samsung Internet for Android,mobile/Android,1659312000,4
+Yandex Browser,desktop/Windows,1656633600,11
+Yandex Browser,desktop/Windows,1656720000,11.555555555555555
+Yandex Browser,desktop/Windows,1656806400,13.741319444444445
+Yandex Browser,desktop/Windows,1656892800,15.043402777777779
+Yandex Browser,desktop/Windows,1656979200,14.969444444444445
+Yandex Browser,desktop/Windows,1657065600,14.505208333333334
+Yandex Browser,desktop/Windows,1657152000,13.986800972559916
+Yandex Browser,desktop/Windows,1657238400,13.209027777777777
+Yandex Browser,desktop/Windows,1657324800,13.630555555555556
+Yandex Browser,desktop/Windows,1657411200,14.682418346073662
+Yandex Browser,desktop/Windows,1657497600,14.906944444444445
+Yandex Browser,desktop/Windows,1657584000,15.828819444444445
+Yandex Browser,desktop/Windows,1657670400,16.521527777777777
+Yandex Browser,desktop/Windows,1657756800,16.35753995830438
+Yandex Browser,desktop/Windows,1657843200,14.921180555555555
+Yandex Browser,desktop/Windows,1657929600,14.490277777777777
+Yandex Browser,desktop/Windows,1658016000,14.525347222222223
+Yandex Browser,desktop/Windows,1658102400,15.704513888888888
+Yandex Browser,desktop/Windows,1658188800,17.483680555555555
+Yandex Browser,desktop/Windows,1658275200,19.072569444444444
+Yandex Browser,desktop/Windows,1658361600,18.829166666666666
+Yandex Browser,desktop/Windows,1658448000,19.11111111111111
+Yandex Browser,desktop/Windows,1658534400,18.755555555555556
+Yandex Browser,desktop/Windows,1658620800,19.393402777777776
+Yandex Browser,desktop/Windows,1658707200,19.14375
+Yandex Browser,desktop/Windows,1658793600,19.269444444444446
+Yandex Browser,desktop/Windows,1658880000,19.25069541029207
+Yandex Browser,desktop/Windows,1658966400,19.032302882945466
+Yandex Browser,desktop/Windows,1659052800,19.981944444444444
+Yandex Browser,desktop/Windows,1659139200,19.759375
+Yandex Browser,desktop/Windows,1659225600,19.936805555555555
+Yandex Browser,desktop/Windows,1659312000,21.43263888888889
+Yandex Browser,mobile/Android,1656633600,5
+Yandex Browser,mobile/Android,1656720000,5
+Yandex Browser,mobile/Android,1656806400,5
+Yandex Browser,mobile/Android,1656892800,5.504513888888889
+Yandex Browser,mobile/Android,1656979200,6.102777777777778
+Yandex Browser,mobile/Android,1657065600,6.186805555555556
+Yandex Browser,mobile/Android,1657152000,6.4164640500173675
+Yandex Browser,mobile/Android,1657238400,6.790972222222222
+Yandex Browser,mobile/Android,1657324800,6.509722222222222
+Yandex Browser,mobile/Android,1657411200,6.317581653926338
+Yandex Browser,mobile/Android,1657497600,6.093055555555556
+Yandex Browser,mobile/Android,1657584000,6.380208333333333
+Yandex Browser,mobile/Android,1657670400,7.111111111111111
+Yandex Browser,mobile/Android,1657756800,8.45135510771369
+Yandex Browser,mobile/Android,1657843200,7.378472222222222
+Yandex Browser,mobile/Android,1657929600,7.79375
+Yandex Browser,mobile/Android,1658016000,7.074305555555555
+Yandex Browser,mobile/Android,1658102400,7.269097222222222
+Yandex Browser,mobile/Android,1658188800,7.920138888888889
+Yandex Browser,mobile/Android,1658275200,7.055208333333334
+Yandex Browser,mobile/Android,1658361600,7.465972222222222
+Yandex Browser,mobile/Android,1658448000,6.888541666666667
+Yandex Browser,mobile/Android,1658534400,7.2444444444444445
+Yandex Browser,mobile/Android,1658620800,6.606597222222222
+Yandex Browser,mobile/Android,1658707200,6.85625
+Yandex Browser,mobile/Android,1658793600,7.433333333333334
+Yandex Browser,mobile/Android,1658880000,7.9614047287899865
+Yandex Browser,mobile/Android,1658966400,7.9676971170545325
+Yandex Browser,mobile/Android,1659052800,7.018055555555556
+Yandex Browser,mobile/Android,1659139200,7.240625
+Yandex Browser,mobile/Android,1659225600,7.6
+Yandex Browser,mobile/Android,1659312000,7.616666666666666
